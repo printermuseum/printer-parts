@@ -67,7 +67,8 @@ The bought and shared parts of 3D printers, as real [SolidCraft](https://github.
 
 1. Put this repository beside the collection: `git clone https://github.com/printermuseum/printer-parts`. Or unzip a [release](https://github.com/printermuseum/printer-parts/releases) and choose its folder in SolidCraft's Parts Library panel.
 2. **Insert it as a link.** Don't copy the file into your printer and don't break the link. Pick size and length by its configuration and parameters.
-3. Not here? Look at [SolidCraft's ordering code parts](https://github.com/tangency-labs/solidcraft-part-generators) (rails, bearings, extrusions) and its own screws. Still nothing: draw it, and send it here.
+3. The three Printrboards are in this repository but not in the release: two of their connectors are the maker's own CAD.
+4. Not here? Look at [SolidCraft's ordering code parts](https://github.com/tangency-labs/solidcraft-part-generators) (rails, bearings, extrusions) and its own screws. Still nothing: draw it, and send it here.
 
 ## Take a newer version
 
