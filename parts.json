@@ -1,0 +1,229 @@
+{
+ "version": "1.0.0",
+ "libraries": {
+  "Printer parts": [
+   {
+    "file": "Printer parts/Electronics/Dupont housing.sc",
+    "what": "Dupont style crimp housing, one row at 2.54 mm pitch, 1 to 8 ways, with contacts; also 2 ways with bare pins",
+    "sha256": "9b052e5321dc3c772d3ba45be173fb89259377b82faaf0942a82e62eb26a8498"
+   },
+   {
+    "file": "Printer parts/Electronics/In-line connector.sc",
+    "what": "In-line wire connector, 2.54 mm pitch, 2 or 3 pins, socket and plug mated, with crimp contacts",
+    "sha256": "cb81b6a2207a005741611135f0feb62bf8c70ca3237d32fa42a59ff69d8d59ef"
+   },
+   {
+    "file": "Printer parts/Electronics/Inductive probe.sc",
+    "what": "Threaded inductive proximity probe. LJ8A3-2-Z/BX, LJ12A3-4-Z/BX and LJ18A3-8 dimension drawings. Cable end, cap diameter and LED assumed.",
+    "sha256": "a4addb8bd03d07d959021527679122c157de17f64b05d6c979f4d78fde3f6cec"
+   },
+   {
+    "file": "Printer parts/Electronics/Micro switch.sc",
+    "what": "Subminiature snap switch, SS / V-153 small format. Omron SS series datasheet (SS-5, SS-5GL, SS-5GL2): body, holes, terminals, lever, roller, positions. Lever root, case step and plunger depth assumed.",
+    "sha256": "aa09e3a0d8fa2b43f294b71a231a790d91b6bf145147001db53f3a065299c5ee"
+   },
+   {
+    "file": "Printer parts/Electronics/Panel power jack.sc",
+    "what": "Panel power jack for a 5.5 x 2.1 mm plug, with hex nut",
+    "sha256": "a2296c7f9b3d716e4c4a8132566565bb599159d8b8975f9ecf3871b3061b1cf3"
+   },
+   {
+    "file": "Printer parts/Electronics/Soldered wire end.sc",
+    "what": "Soldered wire end: tinned conductor flat on a lug with its solder",
+    "sha256": "98b93bf7a0f81ecc344312af84795f15e6596222734bc6cdd92a59b2cdb53116"
+   },
+   {
+    "file": "Printer parts/Hardware/Push-in rubber foot.sc",
+    "what": "Push-in rubber foot for a hole in sheet metal, hole x sheet x pad",
+    "sha256": "35d7aa1bb73d370b6827ad643fd0dcf462ab69a95aa71b3b6b458101ef5dcbd0"
+   },
+   {
+    "file": "Printer parts/Motion/Axial fan.sc",
+    "what": "Axial fan, square, configurable size; the rotor turns on the joint Spin",
+    "sha256": "b7e2a2f8877ee3cdda9430a4446d1ad29a276f66907ff7e72e1a377a4be98c93"
+   },
+   {
+    "file": "Printer parts/Motion/Lead nut, flanged.sc",
+    "what": "Flanged brass lead nut, configurable size, thread really cut",
+    "sha256": "efc2906ddc04139a76c2f0680edbf593d5e7014641bce673c1193b3f25170949"
+   },
+   {
+    "file": "Printer parts/Motion/Leadscrew.sc",
+    "what": "Leadscrew, configurable size and length; thread rendered on the shaft (rows with `light`) or cut",
+    "sha256": "95c79d51a638af02bbca6642fb9b3991beaa079b7d93c9a2648d7efc5107355d"
+   },
+   {
+    "file": "Printer parts/Motion/Radial blower.sc",
+    "what": "Single inlet centrifugal blower. Sunon MF50151VX-B00U-A99; Delta BFB0512, BFB0412, BFB0305 series; Cofan BGE04020. Wheel, walls and blade count assumed.",
+    "sha256": "9e27094ddbbde6573a2fdd03ca3d276d488e04e51d1c31eba916e46a13cf9a4f"
+   },
+   {
+    "file": "Printer parts/Motion/Shaft coupler.sc",
+    "what": "Shaft coupler with captive hardware, spiral, solid or clamping",
+    "sha256": "a4930a5aba007e6763546d15c4e474132f9dfc12c4f63d39c2d85323b7d5f47a"
+   }
+  ],
+  "Printrbot parts": [
+   {
+    "file": "Printrbot parts/Plugs/4-pin power plug.sc",
+    "what": "4-pin power plug (Molex Mini-Fit Jr 5557-04R shape) of the Printrboard's PWR socket. 'mate' is pin 1 on the socket's top face, x toward pin 2, the latch arm on -y; 'wire i' is where wire i leaves, along z. Sizes: footprint of the 5566-06A header family (KiCad), heights from Printrbot's Play guide photos (about 1 mm).",
+    "sha256": "a708f4c973de8140a75e8c98d9c4041aed7eb73a0e12e2dca5fb99af7b505d86"
+   },
+   {
+    "file": "Printrbot parts/Plugs/6-pin power plug.sc",
+    "what": "6-pin power plug (Molex Mini-Fit Jr 5557-06R shape) of the Printrboard's PWR socket. 'mate' is pin 1 on the socket's top face, x toward pin 2, the latch arm on -y; 'wire i' is where wire i leaves, along z. Sizes: footprint of the 5566-06A header family (KiCad), heights from Printrbot's Play guide photos (about 1 mm).",
+    "sha256": "4280071d678998750925e42bbb1b2ff595a4ac1238889f43d7bb0cebb9e3d0fb"
+   },
+   {
+    "file": "Printrbot parts/Plugs/Fan plug.sc",
+    "what": "Fan plug: Molex KK 254 style crimp housing for 2 wires, as on Printrbot's harnesses. 'mate' is pin 1 on the face that sits on the header's base, x toward the last pin, the lock on -y; 'wire i' is where wire i leaves, along z. Length and width from the header (KiCad model of Molex 6410), height 12.7 and details from Printrbot's Play guide photos (about 0.5 mm).",
+    "sha256": "230e54429f801368d2d3d795fef6bdc112f54989ff2753a478d7260d63424365"
+   },
+   {
+    "file": "Printrbot parts/Plugs/KK plug 2 pin.sc",
+    "what": "KK plug 2 pin: Molex KK 254 style crimp housing for 2 wires, as on Printrbot's harnesses. 'mate' is pin 1 on the face that sits on the header's base, x toward the last pin, the lock on -y; 'wire i' is where wire i leaves, along z. Length and width from the header (KiCad model of Molex 6410), height 12.7 and details from Printrbot's Play guide photos (about 0.5 mm).",
+    "sha256": "711d1887210bbea56cf6261710667c092dce011ff86fabc691fc68f341bc5d9c"
+   },
+   {
+    "file": "Printrbot parts/Plugs/KK plug 3 pin.sc",
+    "what": "KK plug 3 pin: Molex KK 254 style crimp housing for 3 wires, as on Printrbot's harnesses. 'mate' is pin 1 on the face that sits on the header's base, x toward the last pin, the lock on -y; 'wire i' is where wire i leaves, along z. Length and width from the header (KiCad model of Molex 6410), height 12.7 and details from Printrbot's Play guide photos (about 0.5 mm).",
+    "sha256": "bdf1713125170f04eacec213321e7d47aa80e94fb8e6ee164d9f893a7ecbba74"
+   },
+   {
+    "file": "Printrbot parts/Plugs/KK plug 4 pin.sc",
+    "what": "KK plug 4 pin: Molex KK 254 style crimp housing for 4 wires, as on Printrbot's harnesses. 'mate' is pin 1 on the face that sits on the header's base, x toward the last pin, the lock on -y; 'wire i' is where wire i leaves, along z. Length and width from the header (KiCad model of Molex 6410), height 12.7 and details from Printrbot's Play guide photos (about 0.5 mm).",
+    "sha256": "e3c0ffef47ba0c32759a31c09eedf48735a46a5ac797a293a97385a0ea2bc944"
+   },
+   {
+    "file": "Printrbot parts/Motion/Ball bearing 624, open.sc",
+    "what": "624 ball bearing, open, with cage. Known from: maker CAD. Source: Printrbot's published STEP PB_Play_v1.00 / PB_MP_v1.02, product '624 Bearing' (the same bodies).",
+    "sha256": "d61bc1e97c308b4075b451fee0ee886304f0889d1c8c862da691328a5b3ceefe"
+   },
+   {
+    "file": "Printrbot parts/Motion/Ball bearing 624Z.sc",
+    "what": "624Z ball bearing, shielded. Known from: maker CAD. Source: Printrbot's published STEP PB_Simple_v1.03, product '624Z Bearing'.",
+    "sha256": "3dbb4199eea6ad963bcc3d417f3925dcdb03f30706521977539f069f2ec4de9d"
+   },
+   {
+    "file": "Printrbot parts/Extruder/Extruder idler bearing 625.sc",
+    "what": "Idler bearing of the Printrbot aluminium extruder, 5 x 16 x 5 (625 size). Known from: maker CAD. Source: Printrbot's published STEP PB_MP_v1.02 / PB_Simple_v1.03, product '16mm Bearing' (the same body).",
+    "sha256": "880aed5b0f3d2c96d92c8a261555dd662808119c47e0305192fdbc50226d3362"
+   },
+   {
+    "file": "Printrbot parts/Electronics/End stop switch.sc",
+    "what": "Printrbot end stop switch with roller-less lever. Known from: maker CAD. Source: Printrbot's published STEP (all three files, product 'ENDSTOP', the same bodies).",
+    "sha256": "fc30506d1296f37b03ef01caea6805ee379f27a1bb406554fa24c30c41d00212"
+   },
+   {
+    "file": "Printrbot parts/Extruder/Aluminium extruder v1.sc",
+    "what": "Printrbot aluminium gear-drive extruder (DDE v1), with spring, idler and screws, without motor. Known from: maker CAD; screws and spring at the maker's places, their sizes measured there. Source: Printrbot's published STEP PB_MP_v1.02 / PB_Simple_v1.03, assembly 'Machined Extruder V1'.",
+    "sha256": "316af83a21f9543b1cac568107d4c8e4bfcf5c743a12d36c2591e7e3e2216ea6"
+   },
+   {
+    "file": "Printrbot parts/Extruder/Aluminium extruder v2.sc",
+    "what": "Printrbot aluminium extruder v2 (Alu Extruder), with spring and screws, without motor. Known from: maker CAD; screws and spring at the maker's places. Source: Printrbot's published STEP PB_Play_v1.00, assembly 'Alu Extruder v2'.",
+    "sha256": "13c326413ba03f3d76db7ca8f8b78b8656f987462203ced57fb98bc5625c7fbd"
+   },
+   {
+    "file": "Printrbot parts/Electronics/Fan 40 mm.sc",
+    "what": "40 x 40 x 10 fan as Printrbot drew it. Known from: maker CAD. Source: Printrbot's published STEP (PB_Simple_v1.03, PB_MP_v1.02, product '40mm Fan').",
+    "sha256": "99016a73b22f7399d494cec614d42a1e668811309913af8540562ef35dff9add"
+   },
+   {
+    "file": "Printrbot parts/Hot end/Ubis hot end, ceramic heater.sc",
+    "what": "Ubis hot end (PEEK body, ceramic heater, brass nozzle). Known from: maker CAD. Source: Printrbot's published STEP PB_MP_v1.02, product 'UBIS HOT END'.",
+    "sha256": "fde100c85faab5c565df838346add218104a5de2cc5c1d9af159071ce820f4cb"
+   },
+   {
+    "file": "Printrbot parts/Hot end/Ubis hot end, all metal.sc",
+    "what": "Ubis all-metal hot end (first type, 2015). Known from: maker CAD; 14 of its 15 fin grooves and the clamping groove from Printrbot's photo. Source: Printrbot's published STEP PB_Play_v1.00, product 'Ubis Metal Hotend'; photos metal-ubis-black-2015-05 and metal-ubis-black-nozzle-2015-05 (Printrbot).",
+    "sha256": "c8d7fa414123de831c20287b06cc8ea506a07462d100a8699b3bf7f267a94381"
+   },
+   {
+    "file": "Printrbot parts/Motion/Linear bearing LM12UU.sc",
+    "what": "LM12UU linear bearing as Printrbot drew it. Known from: maker CAD. Source: Printrbot's published STEP PB_Simple_v1.03, product 'LM12UU'.",
+    "sha256": "e92d0bfa20ba0549b662a502a0d652b474b6acba6c7e8fed3d47830c1ec6dfed"
+   },
+   {
+    "file": "Printrbot parts/Motion/Linear bearing LM8UU.sc",
+    "what": "LM8UU linear bearing. Known from: maker CAD. Source: Printrbot's published STEP PB_Play_v1.00 / PB_Simple_v1.03, product 'LM8UU-Bearing' (the same body).",
+    "sha256": "5e0719e544421b52c9124391515e22187b6a906f70d416b5e04418f916fef318"
+   },
+   {
+    "file": "Printrbot parts/Electronics/Printrboard D.sc",
+    "what": "Printrbot's Printrboard, rows F5 (Play guide), F6 and D, from the maker's Eagle layouts (github.com/Printrbot/Printrboard, CC BY-SA 3.0; Lincomatic, lwalkera and others). Origin: lower left corner, under side; x along the long side, z up. Frames 'NAME plug' take the plug parts' 'mate'. Connector table: design property org.printrbot.connectors. Part heights from KiCad's connector models and Printrbot's guide photos.",
+    "sha256": "30af88040ea4c3628461dee4812e88a64624dfe63ad48d0a72133858ad271dc0"
+   },
+   {
+    "file": "Printrbot parts/Electronics/Printrboard F6.sc",
+    "what": "Printrbot's Printrboard, rows F5 (Play guide), F6 and D, from the maker's Eagle layouts (github.com/Printrbot/Printrboard, CC BY-SA 3.0; Lincomatic, lwalkera and others). Origin: lower left corner, under side; x along the long side, z up. Frames 'NAME plug' take the plug parts' 'mate'. Connector table: design property org.printrbot.connectors. Part heights from KiCad's connector models and Printrbot's guide photos.",
+    "sha256": "c6a80af10a94f2cac4f26ef4e56a30796db2cca03cbff26c69a582f35eeeda58"
+   },
+   {
+    "file": "Printrbot parts/Electronics/Printrboard F5.sc",
+    "what": "Printrbot's Printrboard, rows F5 (Play guide), F6 and D, from the maker's Eagle layouts (github.com/Printrbot/Printrboard, CC BY-SA 3.0; Lincomatic, lwalkera and others). Origin: lower left corner, under side; x along the long side, z up. Frames 'NAME plug' take the plug parts' 'mate'. Connector table: design property org.printrbot.connectors. Part heights from KiCad's connector models and Printrbot's guide photos.",
+    "sha256": "a39af3d6903e9e6b7f8efe3b3558ff2d5c4b5f43731e835067d5d891a9bf6202"
+   },
+   {
+    "file": "Printrbot parts/Electronics/Inductive probe SN04-N.sc",
+    "what": "SN04-N inductive proximity switch. Known from: maker CAD. Source: Printrbot's published STEP PB_MP_v1.02, product 'SN04-N'.",
+    "sha256": "72aa30b6aeef4439c5cae3d51aeb6af8ef1bcacd9e5d66b5867dcc600bad1241"
+   },
+   {
+    "file": "Printrbot parts/Motion/Pulley GT2, 20 teeth.sc",
+    "what": "GT2 pulley, 20 teeth, 5 mm bore, 6 mm belt. Known from: maker CAD; teeth of the GT2 profile, not looked up; set screws assumed. Source: Printrbot's published STEP PB_Simple_v1.03 / PB_MP_v1.02, product '20T GT2 Pulley'.",
+    "sha256": "2ffd2fc079e3dfe3985f0d3f74ba8f5cfc04ddc2e72737f722d26093234c760a"
+   },
+   {
+    "file": "Printrbot parts/Motion/Belt idler, Metal Plus.sc",
+    "what": "Printrbot belt idler: two pulley halves on two 624 bearings (Plus). Known from: maker CAD. Source: Printrbot's published STEP PB_MP_v1.02, assembly 'GT 2 Pulley W Bearings'.",
+    "sha256": "0d8cfca305334301e2153cf5856b6e7fee954c221ba5abb3957c65b0a8452972"
+   },
+   {
+    "file": "Printrbot parts/Motion/Belt idler, Play.sc",
+    "what": "Printrbot belt idler: two pulley halves on two 624 bearings (Play). Known from: maker CAD. Source: Printrbot's published STEP PB_Play_v1.00, assembly 'GT 2 Pulley W Bearings'.",
+    "sha256": "de46994d74738a8803f2e3bd5690f876bf5c18410383c4107f018b96797a0812"
+   },
+   {
+    "file": "Printrbot parts/Motion/Z coupler, Metal Plus.sc",
+    "what": "Printrbot Z Rod Coupler (Plus), 5 mm to 1/4 inch. Known from: maker CAD. Source: Printrbot's published STEP PB_MP_v1.02, product 'Z Rod Coupler'.",
+    "sha256": "8fe0b899655ba9476be11e21e2ec5144892d409080bdd8f47b2cc0eeaeb09420"
+   },
+   {
+    "file": "Printrbot parts/Motion/Z coupler, Simple Metal.sc",
+    "what": "Printrbot Z Rod Coupler (Simple Metal), as the maker drew it: 5 mm bore right through. Known from: maker CAD. Source: Printrbot's published STEP PB_Simple_v1.03, product 'Z Rod Coupler'.",
+    "sha256": "f9ff23424e0c729b6441a533dad8c3e8eeba931c3a93844d28c48909efa19f2e"
+   },
+   {
+    "file": "Printrbot parts/Motion/Z coupler, Play.sc",
+    "what": "Printrbot Solid Z Coupler v1. Known from: maker CAD for the 6.35 bore, assumed 5 mm alternative. Source: Printrbot's published STEP PB_Play_v1.00, product 'Solid Z Coupler v1'.",
+    "sha256": "0b4494a71c21339da0ce2a2f86443cdff988296f2cf90c68712c0781c9858885"
+   },
+   {
+    "file": "Printrbot parts/Motion/Z nut, flanged.sc",
+    "what": "Printrbot flanged Z nut ('Simple Maker Nut'), 1/4-16 Acme. Known from: maker CAD; thread as z-screw-acme. Source: Printrbot's published STEP PB_MP_v1.02, product 'SImple Maker Nut'.",
+    "sha256": "c2244b753530e62966612efaec8a7a9636a8840bcd2f8d36a4ecef4664342850"
+   },
+   {
+    "file": "Printrbot parts/Motion/Z nut, Play.sc",
+    "what": "Printrbot Play Z nut (flat bar with the lead thread across it). Known from: maker CAD; thread as z-screw-acme. Source: Printrbot's published STEP PB_Play_v1.00, product 'PB Mini Z Nut'.",
+    "sha256": "0005504f57eb45c9a0ad07b0b41696e516ad9479447b087bd34fd081cb8173eb"
+   },
+   {
+    "file": "Printrbot parts/Motion/Z screw, Acme, 355 mm.sc",
+    "what": "Printrbot Z screw, 1/4-16 Acme. Known from: maker CAD (diameter, length, chamfer), lead from steps/mm, 5 mm journal length assumed. Source: Printrbot's published STEP 'PB Mini Z Acme Screw', '250x8 Acme Thread', 'PB PM Z Threaded Rod'.",
+    "sha256": "3bf0e2a121c39e418987656fdbb079cd39ac96d9a112d1514f19bdf898c2137e"
+   },
+   {
+    "file": "Printrbot parts/Motion/Z screw, Acme.sc",
+    "what": "Printrbot Z screw, 1/4-16 Acme. Known from: maker CAD (diameter, length, chamfer), lead from steps/mm, 5 mm journal length assumed. Source: Printrbot's published STEP 'PB Mini Z Acme Screw', '250x8 Acme Thread', 'PB PM Z Threaded Rod'.",
+    "sha256": "197201e5e67563f603bc7a01a39ca2beb5c841f300b8b6719d01de5a2c3618e4"
+   },
+   {
+    "file": "Printrbot parts/Electronics/Inductive Z sensor M12.sc",
+    "what": "Printrbot inductive Z sensor, M12x1, with two nuts and cable. Known from: maker CAD; nuts and cable assumed. Source: Printrbot's published STEP PB_Simple_v1.03 / PB_Play_v1.00 / PB_MP_v1.02, product 'Z Sensor' (the same body in all three).",
+    "sha256": "4ba27f4c6227b7bdf35bd59480b2f24be9af545a1cf700cb30b7a9fc06ac0e06"
+   }
+  ]
+ }
+}

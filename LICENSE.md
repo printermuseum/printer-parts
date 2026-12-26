@@ -1,0 +1,3 @@
+- `Printer parts/`: [CC0 1.0](Printer%20parts/LICENSE)
+- `Printrbot parts/`: [CC BY-SA 3.0](Printrbot%20parts/LICENSE), with the exceptions in its [NOTICE](Printrbot%20parts/NOTICE.md)
+- Everything else here (scripts, texts, pictures): CC0 1.0
