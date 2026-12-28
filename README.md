@@ -75,6 +75,8 @@ Origin of both: lower left corner of the board, motor headers at the top, Z 0 on
 
 The Mini was compared with photos of real boards. The ReMix follows its board file; the colours and shapes of its parts are taken from the Mini, not from a photo.
 
+The circuits build on [Smoothieboard](https://github.com/Smoothieware/Smoothieboard) by Arthur Wolf and Mark Cooper (CERN OHL v1.2 or later). The layouts and schematics are in [boards/cohesion3d](https://github.com/printermuseum/boards/tree/main/cohesion3d), under that licence.
+
 ![Cohesion3D Mini](pictures/cohesion3d-mini.png)
 
 ![Cohesion3D ReMix](pictures/cohesion3d-remix.png)
