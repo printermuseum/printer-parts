@@ -1,3 +1,4 @@
 - `Printer parts/`: [CC0 1.0](Printer%20parts/LICENSE)
 - `Printrbot parts/`: [CC BY-SA 3.0](Printrbot%20parts/LICENSE), with the exceptions in its [NOTICE](Printrbot%20parts/NOTICE.md)
+- `Cohesion3D parts/`: [CC BY-SA 4.0](Cohesion3D%20parts/LICENSE), designed by Ray Kholodovsky, Cohesion3D
 - Everything else here (scripts, texts, pictures): CC0 1.0

@@ -224,6 +224,18 @@
     "what": "Printrbot inductive Z sensor, M12x1, with two nuts and cable. Known from: maker CAD; nuts and cable assumed. Source: Printrbot's published STEP PB_Simple_v1.03 / PB_Play_v1.00 / PB_MP_v1.02, product 'Z Sensor' (the same body in all three).",
     "sha256": "2657bb5ef99176c1bccaa95e905aef46b1c6442d96b384caed16ed3c2e09f30e"
    }
+  ],
+  "Cohesion3D parts": [
+   {
+    "file": "Cohesion3D parts/Electronics/Cohesion3D Mini.sc",
+    "what": "Cohesion3D Mini 2.3 and 2.4 controller board: with or without four TMC2100 drivers and their heat sinks. Designed by Ray Kholodovsky, Cohesion3D",
+    "sha256": "0ccdd3561b315d4f9c2a914d53c902725e0c2ec86a70eaddcf1840114d9a5d07"
+   },
+   {
+    "file": "Cohesion3D parts/Electronics/Cohesion3D ReMix.sc",
+    "what": "Cohesion3D ReMix controller board: with or without six A4988 drivers and their heat sinks. Designed by Ray Kholodovsky, Cohesion3D. Based on work from github.com/openhardwarecoza",
+    "sha256": "77ed68219d2c936ae48ebf4cfc7e05fb0e206899819282cb082b801de024d73f"
+   }
   ]
  }
 }

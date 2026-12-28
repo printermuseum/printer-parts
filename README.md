@@ -8,6 +8,7 @@ The bought and shared parts of 3D printers, as real [SolidCraft](https://github.
 |---|---|---|
 | [Printer parts](Printer%20parts) | Drawn by us from standards, data sheets and our own measuring | [CC0 1.0](Printer%20parts/LICENSE): use it for anything |
 | [Printrbot parts](Printrbot%20parts) | From Printrbot's own published CAD and board files | [CC BY-SA 3.0](Printrbot%20parts/LICENSE), credit Printrbot. Two connectors on the boards are their maker's, see [NOTICE](Printrbot%20parts/NOTICE.md) |
+| [Cohesion3D parts](Cohesion3D%20parts) | Cohesion3D controller boards, designed by Ray Kholodovsky, Cohesion3D. 3D models only | [CC BY-SA 4.0](Cohesion3D%20parts/LICENSE), credit "Ray Kholodovsky, Cohesion3D" |
 
 ### Printer parts
 
@@ -63,11 +64,26 @@ The bought and shared parts of 3D printers, as real [SolidCraft](https://github.
 | [Plugs/KK plug 3 pin](Printrbot%20parts/Plugs/KK%20plug%203%20pin.sc) | KK plug 3 pin: Molex KK 254 style crimp housing for 3 wires, as on Printrbot's harnesses |
 | [Plugs/KK plug 4 pin](Printrbot%20parts/Plugs/KK%20plug%204%20pin.sc) | KK plug 4 pin: Molex KK 254 style crimp housing for 4 wires, as on Printrbot's harnesses |
 
+### Cohesion3D parts
+
+| Part | What |
+|---|---|
+| [Electronics/Cohesion3D Mini](Cohesion3D%20parts/Electronics/Cohesion3D%20Mini.sc) | Cohesion3D Mini 2.3 and 2.4 controller board: with or without four TMC2100 drivers and their heat sinks. Designed by Ray Kholodovsky, Cohesion3D. Rows: `full`, `drivers`, `covered` (plain, fast to load), `2.4` |
+| [Electronics/Cohesion3D ReMix](Cohesion3D%20parts/Electronics/Cohesion3D%20ReMix.sc) | Cohesion3D ReMix controller board: with or without six A4988 drivers and their heat sinks. Designed by Ray Kholodovsky, Cohesion3D. Based on work from [openhardwarecoza](https://github.com/openhardwarecoza). Rows: `full`, `drivers`, `covered` (plain, fast to load) |
+
+Origin of both: lower left corner of the board, motor headers at the top, Z 0 on the underside. Mini: 100 x 65 mm, four 4.2 mm holes at (8, 6), (8, 60), (95, 6), (95, 60) mm. ReMix: 101 x 101 mm, four 3.2 mm holes at (3, 3), (3, 98), (98, 3), (98, 98) mm.
+
+The Mini was compared with photos of real boards. The ReMix follows its board file; the colours and shapes of its parts are taken from the Mini, not from a photo.
+
+![Cohesion3D Mini](pictures/cohesion3d-mini.png)
+
+![Cohesion3D ReMix](pictures/cohesion3d-remix.png)
+
 ## Use a part
 
 1. Put this repository beside the collection: `git clone https://github.com/printermuseum/printer-parts`. Or unzip a [release](https://github.com/printermuseum/printer-parts/releases) and choose its folder in SolidCraft's Parts Library panel.
 2. **Insert it as a link.** Don't copy the file into your printer and don't break the link. Pick size and length by its configuration and parameters.
-3. The three Printrboards are in this repository but not in the release: two of their connectors are the maker's own CAD.
+3. The three Printrboards and the Cohesion3D boards are in this repository but not in the release.
 4. Not here? Look at [SolidCraft's ordering code parts](https://github.com/tangency-labs/solidcraft-part-generators) (rails, bearings, extrusions) and its own screws. Still nothing: draw it, and send it here.
 
 ## Take a newer version
